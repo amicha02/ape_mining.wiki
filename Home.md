@@ -1,1 +1,1 @@
-Welcome to the ape_mining wiki!
+# Ape Minders: Trading Cryptocurrency on NFT Signals
